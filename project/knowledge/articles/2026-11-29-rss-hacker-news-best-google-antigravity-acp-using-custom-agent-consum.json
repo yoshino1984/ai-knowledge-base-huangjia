@@ -1,0 +1,34 @@
+{
+  "id": "2026-11-29-rss-hacker-news-best-google-antigravity-acp-using-custom-agent-consum",
+  "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+  "source": "rss:Hacker News Best",
+  "source_url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+  "author": "Hacker News Best",
+  "published_at": "2026-11-29T16:38:30.881852+00:00",
+  "collected_at": "2026-11-29T16:38:30.881861+00:00",
+  "summary": "该内容来自 Hacker News，讨论 Google Antigravity CLI 的一个 GitHub issue：使用 custom-agent 模式时，每个 token 消耗的配额是正常情况的 4 倍。该问题获得 390 分和 190 条评论，反映出开发者对 AI 代理工具配额计费机制的高度关注，对使用该工具的用户具有实际参考价值。",
+  "score": 7,
+  "tags": [
+    "AI agent",
+    "quota billing",
+    "Google Antigravity",
+    "developer tools"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "该内容来自 Hacker News，讨论 Google Antigravity CLI 的一个 GitHub issue：使用 custom-agent 模式时，每个 token 消耗的配额是正常情况的 4 倍。该问题获得 390 分和 190 条评论，反映出开发者对 AI 代理工具配额计费机制的高度关注，对使用该工具的用户具有实际参考价值。",
+    "score": 7,
+    "tags": [
+      "AI agent",
+      "quota billing",
+      "Google Antigravity",
+      "developer tools"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-11-29T16:39:18.909859+00:00"
+}

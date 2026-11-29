@@ -1,0 +1,32 @@
+{
+  "id": "2026-11-29-rss-hacker-news-best-woman-evicted-after-landlord-s-ai-assistant-told",
+  "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+  "source": "rss:Hacker News Best",
+  "source_url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+  "author": "Hacker News Best",
+  "published_at": "2026-11-29T16:38:30.881957+00:00",
+  "collected_at": "2026-11-29T16:38:30.881959+00:00",
+  "summary": "文章报道了一名女性因房东的 AI 助手告知她可以延迟支付租金而遭到驱逐的事件，揭示了 AI 系统在关键决策场景中的责任与可靠性问题。该案例引发了对 AI 助手法律效力、透明度及问责机制的讨论，对 AI 伦理和产品设计具有警示价值。",
+  "score": 7,
+  "tags": [
+    "AI伦理",
+    "责任归属",
+    "法律风险"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "文章报道了一名女性因房东的 AI 助手告知她可以延迟支付租金而遭到驱逐的事件，揭示了 AI 系统在关键决策场景中的责任与可靠性问题。该案例引发了对 AI 助手法律效力、透明度及问责机制的讨论，对 AI 伦理和产品设计具有警示价值。",
+    "score": 7,
+    "tags": [
+      "AI伦理",
+      "责任归属",
+      "法律风险"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-11-29T16:39:18.909886+00:00"
+}
