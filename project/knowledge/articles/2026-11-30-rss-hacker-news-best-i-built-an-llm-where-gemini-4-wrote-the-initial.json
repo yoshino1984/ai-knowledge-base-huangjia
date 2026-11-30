@@ -1,0 +1,34 @@
+{
+  "id": "2026-11-30-rss-hacker-news-best-i-built-an-llm-where-gemini-4-wrote-the-initial",
+  "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+  "source": "rss:Hacker News Best",
+  "source_url": "https://weights-as-code.pages.dev/",
+  "author": "Hacker News Best",
+  "published_at": "2026-11-30T20:40:33.856711+00:00",
+  "collected_at": "2026-11-30T20:40:33.856722+00:00",
+  "summary": "该项目展示了一种新颖的 LLM 构建方式：让 Gemini 4 将初始权重直接写成代码，而非传统的二进制权重文件。其价值在于探索了模型权重的可读、可版本化表示，为模型调试、教学和可复现研究提供了新思路。",
+  "score": 7,
+  "tags": [
+    "LLM",
+    "权重表示",
+    "代码生成",
+    "可复现性"
+  ],
+  "audience": "advanced",
+  "analysis": {
+    "summary": "该项目展示了一种新颖的 LLM 构建方式：让 Gemini 4 将初始权重直接写成代码，而非传统的二进制权重文件。其价值在于探索了模型权重的可读、可版本化表示，为模型调试、教学和可复现研究提供了新思路。",
+    "score": 7,
+    "tags": [
+      "LLM",
+      "权重表示",
+      "代码生成",
+      "可复现性"
+    ],
+    "audience": "advanced",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-11-30T20:41:24.412035+00:00"
+}

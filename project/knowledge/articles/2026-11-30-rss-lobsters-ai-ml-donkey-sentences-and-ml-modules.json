@@ -1,0 +1,34 @@
+{
+  "id": "2026-11-30-rss-lobsters-ai-ml-donkey-sentences-and-ml-modules",
+  "title": "Donkey Sentences and ML Modules",
+  "source": "rss:Lobsters AI ML",
+  "source_url": "https://pithlessly.github.io/donkey-sentences-and-modules",
+  "author": "Lobsters AI ML",
+  "published_at": "2026-11-30T20:40:34.658674+00:00",
+  "collected_at": "2026-11-30T20:40:34.658675+00:00",
+  "summary": "这篇文章基于 Christine 的观察，结合 1ML 模块系统的介绍，探讨了语言学中的驴子句（Donkey Sentences）与机器学习模块之间的类比关系。它可能揭示了自然语言中的指代现象与模块系统中的依赖管理之间的深层联系，为理解 ML 模块设计提供了新的视角。",
+  "score": 7,
+  "tags": [
+    "ML Modules",
+    "Donkey Sentences",
+    "1ML",
+    "语言学与编程语言"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "这篇文章基于 Christine 的观察，结合 1ML 模块系统的介绍，探讨了语言学中的驴子句（Donkey Sentences）与机器学习模块之间的类比关系。它可能揭示了自然语言中的指代现象与模块系统中的依赖管理之间的深层联系，为理解 ML 模块设计提供了新的视角。",
+    "score": 7,
+    "tags": [
+      "ML Modules",
+      "Donkey Sentences",
+      "1ML",
+      "语言学与编程语言"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-11-30T20:41:24.412077+00:00"
+}

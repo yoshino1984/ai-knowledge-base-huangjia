@@ -1,0 +1,32 @@
+{
+  "id": "2026-11-30-rss-lobsters-ai-ml-an-introduction-to-probabilistic-programming-202",
+  "title": "An Introduction to Probabilistic Programming (2021)",
+  "source": "rss:Lobsters AI ML",
+  "source_url": "https://arxiv.org/abs/1809.10756",
+  "author": "Lobsters AI ML",
+  "published_at": "2026-11-30T20:40:34.658598+00:00",
+  "collected_at": "2026-11-30T20:40:34.658607+00:00",
+  "summary": "该内容介绍概率编程（Probabilistic Programming）的基本概念、方法与应用，来自 Lobsters AI ML 社区讨论。它为读者理解概率编程这一 AI 技术领域提供了入门指引，并附有社区评论可供参考。",
+  "score": 7,
+  "tags": [
+    "概率编程",
+    "AI",
+    "机器学习"
+  ],
+  "audience": "beginner",
+  "analysis": {
+    "summary": "该内容介绍概率编程（Probabilistic Programming）的基本概念、方法与应用，来自 Lobsters AI ML 社区讨论。它为读者理解概率编程这一 AI 技术领域提供了入门指引，并附有社区评论可供参考。",
+    "score": 7,
+    "tags": [
+      "概率编程",
+      "AI",
+      "机器学习"
+    ],
+    "audience": "beginner",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-11-30T20:41:24.412061+00:00"
+}

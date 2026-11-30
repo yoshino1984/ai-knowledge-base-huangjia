@@ -1,0 +1,34 @@
+{
+  "id": "2026-11-30-rss-lobsters-ai-ml-the-agent-use-of-agent-beings-agent-cybernetics",
+  "title": "The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents",
+  "source": "rss:Lobsters AI ML",
+  "source_url": "https://arxiv.org/html/2605.10754",
+  "author": "Lobsters AI ML",
+  "published_at": "2026-11-30T20:40:34.658642+00:00",
+  "collected_at": "2026-11-30T20:40:34.658644+00:00",
+  "summary": "该内容提出“Agent Cybernetics”（智能体控制论）作为基础智能体（Foundation Agents）缺失的科学，探讨智能体如何被使用以及智能体之间的交互与控制问题。其价值在于为当前基础智能体研究补充控制论视角，可能推动更系统化的智能体设计与治理框架。",
+  "score": 6,
+  "tags": [
+    "agent",
+    "cybernetics",
+    "foundation-agents",
+    "AI-theory"
+  ],
+  "audience": "advanced",
+  "analysis": {
+    "summary": "该内容提出“Agent Cybernetics”（智能体控制论）作为基础智能体（Foundation Agents）缺失的科学，探讨智能体如何被使用以及智能体之间的交互与控制问题。其价值在于为当前基础智能体研究补充控制论视角，可能推动更系统化的智能体设计与治理框架。",
+    "score": 6,
+    "tags": [
+      "agent",
+      "cybernetics",
+      "foundation-agents",
+      "AI-theory"
+    ],
+    "audience": "advanced",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-11-30T20:41:24.412071+00:00"
+}
