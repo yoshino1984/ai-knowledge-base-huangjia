@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-02-rss-lobsters-ai-ml-fizzbuzz-at-the-frontier-humans-need-not-apply",
+  "title": "FizzBuzz at the Frontier: Humans Need Not Apply",
+  "source": "rss:Lobsters AI ML",
+  "source_url": "https://kirancodes.me/posts/log-fizzbuzz-frontier.html",
+  "author": "Lobsters AI ML",
+  "published_at": "2026-12-02T05:14:44.736388+00:00",
+  "collected_at": "2026-12-02T05:14:44.736397+00:00",
+  "summary": "该内容标题暗示探讨 AI 在编程任务（如 FizzBuzz）上的能力边界，可能讨论 AI 取代人类程序员的趋势或局限性。来自 Lobsters AI ML 社区，具有技术讨论价值，但描述仅包含评论链接，缺乏具体内容细节。",
+  "score": 5,
+  "tags": [
+    "AI",
+    "编程",
+    "FizzBuzz",
+    "人类替代"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "该内容标题暗示探讨 AI 在编程任务（如 FizzBuzz）上的能力边界，可能讨论 AI 取代人类程序员的趋势或局限性。来自 Lobsters AI ML 社区，具有技术讨论价值，但描述仅包含评论链接，缺乏具体内容细节。",
+    "score": 5,
+    "tags": [
+      "AI",
+      "编程",
+      "FizzBuzz",
+      "人类替代"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-02T05:15:36.956860+00:00"
+}
