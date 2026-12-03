@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-03-rss-lobsters-ai-ml-amber-eye-a-slay-the-spire-engine-approaching-to",
+  "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+  "source": "rss:Lobsters AI ML",
+  "source_url": "https://8e9f.github.io/amber_eye/",
+  "author": "Lobsters AI ML",
+  "published_at": "2026-12-03T09:39:17.690392+00:00",
+  "collected_at": "2026-12-03T09:39:17.690405+00:00",
+  "summary": "Amber Eye 是一个针对卡牌游戏《Slay the Spire》的 AI 引擎，其表现已接近顶级人类玩家水平。该项目展示了 AI 在复杂策略游戏中的决策能力，对游戏 AI 和强化学习研究具有参考价值。",
+  "score": 7,
+  "tags": [
+    "game AI",
+    "reinforcement learning",
+    "strategy games"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "Amber Eye 是一个针对卡牌游戏《Slay the Spire》的 AI 引擎，其表现已接近顶级人类玩家水平。该项目展示了 AI 在复杂策略游戏中的决策能力，对游戏 AI 和强化学习研究具有参考价值。",
+    "score": 7,
+    "tags": [
+      "game AI",
+      "reinforcement learning",
+      "strategy games"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-03T09:40:02.197487+00:00"
+}
