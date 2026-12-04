@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-04-rss-hacker-news-best-google-sent-me-to-collections-gcp-s-20-min-ai-al",
+  "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+  "source": "rss:Hacker News Best",
+  "source_url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+  "author": "Hacker News Best",
+  "published_at": "2026-12-04T16:33:10.500509+00:00",
+  "collected_at": "2026-12-04T16:33:10.500519+00:00",
+  "summary": "一名用户报告 Google Cloud Platform 的 Vertex AI 告警延迟约 10 小时才触发，导致其产生 7.6 万美元账单并被 Google 送交催收。该事件在 Hacker News 上引发广泛讨论，凸显云服务商告警机制、成本控制与客户支持方面的严重问题，对云用户具有重要警示价值。",
+  "score": 7,
+  "tags": [
+    "Google Cloud Platform",
+    "Vertex AI",
+    "云成本管理",
+    "告警延迟",
+    "客户支持"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "一名用户报告 Google Cloud Platform 的 Vertex AI 告警延迟约 10 小时才触发，导致其产生 7.6 万美元账单并被 Google 送交催收。该事件在 Hacker News 上引发广泛讨论，凸显云服务商告警机制、成本控制与客户支持方面的严重问题，对云用户具有重要警示价值。",
+    "score": 7,
+    "tags": [
+      "Google Cloud Platform",
+      "Vertex AI",
+      "云成本管理",
+      "告警延迟",
+      "客户支持"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-04T16:33:50.417624+00:00"
+}

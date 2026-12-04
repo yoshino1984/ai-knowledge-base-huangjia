@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-04-rss-lobsters-ai-ml-ephyra-a-new-agentic-property-based-testing-libr",
+  "title": "Ephyra: A new agentic property-based testing library to find the bugs you missed",
+  "source": "rss:Lobsters AI ML",
+  "source_url": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/",
+  "author": "Lobsters AI ML",
+  "published_at": "2026-12-04T16:33:10.697489+00:00",
+  "collected_at": "2026-12-04T16:33:10.697491+00:00",
+  "summary": "Ephyra 是一个基于智能体的属性测试库，旨在发现传统测试可能遗漏的软件缺陷。它结合属性测试与 AI 智能体，自动生成和优化测试用例，提升缺陷检测能力。该工具对关注自动化测试和 AI 辅助软件质量保障的开发者具有实用价值。",
+  "score": 7,
+  "tags": [
+    "属性测试",
+    "AI智能体",
+    "软件测试",
+    "缺陷检测"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "Ephyra 是一个基于智能体的属性测试库，旨在发现传统测试可能遗漏的软件缺陷。它结合属性测试与 AI 智能体，自动生成和优化测试用例，提升缺陷检测能力。该工具对关注自动化测试和 AI 辅助软件质量保障的开发者具有实用价值。",
+    "score": 7,
+    "tags": [
+      "属性测试",
+      "AI智能体",
+      "软件测试",
+      "缺陷检测"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-04T16:33:50.417675+00:00"
+}

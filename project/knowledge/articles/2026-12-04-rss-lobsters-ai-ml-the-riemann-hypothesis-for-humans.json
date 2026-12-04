@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-04-rss-lobsters-ai-ml-the-riemann-hypothesis-for-humans",
+  "title": "The Riemann Hypothesis for humans",
+  "source": "rss:Lobsters AI ML",
+  "source_url": "https://arxiv.org/html/2612.03144v1",
+  "author": "Lobsters AI ML",
+  "published_at": "2026-12-04T16:33:10.697439+00:00",
+  "collected_at": "2026-12-04T16:33:10.697452+00:00",
+  "summary": "该内容介绍了一篇面向普通读者的黎曼假设解释文章，旨在用通俗易懂的方式阐述这一数学难题的核心概念与意义。其价值在于降低高等数学的理解门槛，让非专业读者也能领略黎曼假设的魅力。",
+  "score": 7,
+  "tags": [
+    "数学",
+    "黎曼假设",
+    "科普"
+  ],
+  "audience": "beginner",
+  "analysis": {
+    "summary": "该内容介绍了一篇面向普通读者的黎曼假设解释文章，旨在用通俗易懂的方式阐述这一数学难题的核心概念与意义。其价值在于降低高等数学的理解门槛，让非专业读者也能领略黎曼假设的魅力。",
+    "score": 7,
+    "tags": [
+      "数学",
+      "黎曼假设",
+      "科普"
+    ],
+    "audience": "beginner",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-04T16:33:50.417669+00:00"
+}

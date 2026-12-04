@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-04-rss-hacker-news-best-i-quit-big-tech-to-build-with-ai",
+  "title": "I quit big tech to build with AI",
+  "source": "rss:Hacker News Best",
+  "source_url": "https://drawsolve.com/blog/building-with-ai",
+  "author": "Hacker News Best",
+  "published_at": "2026-12-04T16:33:10.500571+00:00",
+  "collected_at": "2026-12-04T16:33:10.500573+00:00",
+  "summary": "一位拥有23年硬件工程经验的产品设计工程师离开大厂，独自用编码智能体（LLM 生成符号残差方程，确定性求解器负责数学与目标搜索）构建第一性原理工程物理引擎。在1000+会话、约30万行代码的实践中，他发现新一代前沿模型让原本5个月、89步的无状态流水线在第2周就被淘汰，重构为15步并删除约10万行代码，同时让引擎在新领域更强。该分享对智能体长周期协作、架构漂移防控和 LLM/求解器边界设计具有较高参考价值。",
+  "score": 8,
+  "tags": [
+    "AI编码智能体",
+    "LLM工程实践",
+    "物理引擎",
+    "架构演进",
+    "人机协作"
+  ],
+  "audience": "advanced",
+  "analysis": {
+    "summary": "一位拥有23年硬件工程经验的产品设计工程师离开大厂，独自用编码智能体（LLM 生成符号残差方程，确定性求解器负责数学与目标搜索）构建第一性原理工程物理引擎。在1000+会话、约30万行代码的实践中，他发现新一代前沿模型让原本5个月、89步的无状态流水线在第2周就被淘汰，重构为15步并删除约10万行代码，同时让引擎在新领域更强。该分享对智能体长周期协作、架构漂移防控和 LLM/求解器边界设计具有较高参考价值。",
+    "score": 8,
+    "tags": [
+      "AI编码智能体",
+      "LLM工程实践",
+      "物理引擎",
+      "架构演进",
+      "人机协作"
+    ],
+    "audience": "advanced",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-04T16:33:50.417648+00:00"
+}
