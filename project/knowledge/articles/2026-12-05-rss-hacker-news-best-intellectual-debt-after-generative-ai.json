@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-05-rss-hacker-news-best-intellectual-debt-after-generative-ai",
+  "title": "Intellectual Debt After Generative AI",
+  "source": "rss:Hacker News Best",
+  "source_url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+  "author": "Hacker News Best",
+  "published_at": "2026-12-05T16:42:53.271296+00:00",
+  "collected_at": "2026-12-05T16:42:53.271299+00:00",
+  "summary": "本文探讨生成式 AI 带来的“智识债务”问题，即过度依赖 AI 生成内容可能导致人类理解力、批判性思维和知识自主性的隐性侵蚀。文章从认识论和社会影响角度分析这一风险，对 AI 时代的个人与组织知识管理具有警示价值。",
+  "score": 7,
+  "tags": [
+    "generative-ai",
+    "intellectual-debt",
+    "critical-thinking",
+    "knowledge-management",
+    "ai-ethics"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "本文探讨生成式 AI 带来的“智识债务”问题，即过度依赖 AI 生成内容可能导致人类理解力、批判性思维和知识自主性的隐性侵蚀。文章从认识论和社会影响角度分析这一风险，对 AI 时代的个人与组织知识管理具有警示价值。",
+    "score": 7,
+    "tags": [
+      "generative-ai",
+      "intellectual-debt",
+      "critical-thinking",
+      "knowledge-management",
+      "ai-ethics"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-05T16:43:40.028437+00:00"
+}

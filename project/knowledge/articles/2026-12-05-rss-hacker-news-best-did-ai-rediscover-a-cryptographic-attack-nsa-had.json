@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-05-rss-hacker-news-best-did-ai-rediscover-a-cryptographic-attack-nsa-had",
+  "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+  "source": "rss:Hacker News Best",
+  "source_url": "https://an.dywa.ng/ecc.html",
+  "author": "Hacker News Best",
+  "published_at": "2026-12-05T16:42:53.271129+00:00",
+  "collected_at": "2026-12-05T16:42:53.271142+00:00",
+  "summary": "该文章探讨AI是否独立重新发现了NSA自2015年就已掌握的椭圆曲线密码学（ECC）攻击方法，引发关于AI安全研究能力与密码学历史的重要讨论。内容价值在于审视AI在密码分析领域的实际能力边界，以及公开研究与情报机构知识之间的差距。",
+  "score": 8,
+  "tags": [
+    "密码学",
+    "AI安全",
+    "椭圆曲线",
+    "NSA",
+    "漏洞发现"
+  ],
+  "audience": "advanced",
+  "analysis": {
+    "summary": "该文章探讨AI是否独立重新发现了NSA自2015年就已掌握的椭圆曲线密码学（ECC）攻击方法，引发关于AI安全研究能力与密码学历史的重要讨论。内容价值在于审视AI在密码分析领域的实际能力边界，以及公开研究与情报机构知识之间的差距。",
+    "score": 8,
+    "tags": [
+      "密码学",
+      "AI安全",
+      "椭圆曲线",
+      "NSA",
+      "漏洞发现"
+    ],
+    "audience": "advanced",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-05T16:43:40.028410+00:00"
+}
