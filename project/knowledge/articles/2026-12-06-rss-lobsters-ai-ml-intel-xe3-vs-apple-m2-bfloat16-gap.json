@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-06-rss-lobsters-ai-ml-intel-xe3-vs-apple-m2-bfloat16-gap",
+  "title": "Intel Xe3 vs Apple M2 bfloat16 gap",
+  "source": "rss:Lobsters AI ML",
+  "source_url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/",
+  "author": "Lobsters AI ML",
+  "published_at": "2026-12-06T16:43:27.268139+00:00",
+  "collected_at": "2026-12-06T16:43:27.268148+00:00",
+  "summary": "该内容讨论 Intel Xe3 与 Apple M2 在 bfloat16 计算性能上的差距，属于硬件架构与 AI 加速能力的对比分析。价值在于帮助开发者理解不同 GPU 架构对低精度浮点运算的支持差异，为 AI 推理与训练场景的硬件选型提供参考。",
+  "score": 7,
+  "tags": [
+    "Intel Xe3",
+    "Apple M2",
+    "bfloat16",
+    "GPU架构",
+    "AI硬件"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "该内容讨论 Intel Xe3 与 Apple M2 在 bfloat16 计算性能上的差距，属于硬件架构与 AI 加速能力的对比分析。价值在于帮助开发者理解不同 GPU 架构对低精度浮点运算的支持差异，为 AI 推理与训练场景的硬件选型提供参考。",
+    "score": 7,
+    "tags": [
+      "Intel Xe3",
+      "Apple M2",
+      "bfloat16",
+      "GPU架构",
+      "AI硬件"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-06T16:44:03.428854+00:00"
+}

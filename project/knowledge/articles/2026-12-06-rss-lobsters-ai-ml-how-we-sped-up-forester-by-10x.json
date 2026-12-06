@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-06-rss-lobsters-ai-ml-how-we-sped-up-forester-by-10x",
+  "title": "How we sped up Forester by 10x",
+  "source": "rss:Lobsters AI ML",
+  "source_url": "https://www.forester-notes.org/K9UX/",
+  "author": "Lobsters AI ML",
+  "published_at": "2026-12-06T16:43:27.268175+00:00",
+  "collected_at": "2026-12-06T16:43:27.268176+00:00",
+  "summary": "该内容介绍 Forester 工具通过技术优化实现 10 倍性能提升的实践，属于工程优化经验分享。核心价值在于展示可复用的性能调优思路与方法，对关注构建工具或系统优化的开发者有参考意义。",
+  "score": 7,
+  "tags": [
+    "性能优化",
+    "Forester",
+    "工程实践"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "该内容介绍 Forester 工具通过技术优化实现 10 倍性能提升的实践，属于工程优化经验分享。核心价值在于展示可复用的性能调优思路与方法，对关注构建工具或系统优化的开发者有参考意义。",
+    "score": 7,
+    "tags": [
+      "性能优化",
+      "Forester",
+      "工程实践"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-06T16:44:03.428861+00:00"
+}
