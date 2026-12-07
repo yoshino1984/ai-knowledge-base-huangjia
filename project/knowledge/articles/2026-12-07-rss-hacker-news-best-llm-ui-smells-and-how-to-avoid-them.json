@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-07-rss-hacker-news-best-llm-ui-smells-and-how-to-avoid-them",
+  "title": "LLM UI smells and how to avoid them",
+  "source": "rss:Hacker News Best",
+  "source_url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+  "author": "Hacker News Best",
+  "published_at": "2026-12-07T21:13:59.277061+00:00",
+  "collected_at": "2026-12-07T21:13:59.277062+00:00",
+  "summary": "这篇文章总结了基于大语言模型（LLM）构建用户界面时常见的“UI 异味”（设计缺陷与反模式），并给出了避免这些问题的实用建议。内容源自 Hacker News 高热度讨论（1075 分、346 条评论），对正在开发 LLM 应用的前端与产品团队具有较高的参考价值。",
+  "score": 8,
+  "tags": [
+    "LLM",
+    "UI设计",
+    "反模式",
+    "前端开发",
+    "人机交互"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "这篇文章总结了基于大语言模型（LLM）构建用户界面时常见的“UI 异味”（设计缺陷与反模式），并给出了避免这些问题的实用建议。内容源自 Hacker News 高热度讨论（1075 分、346 条评论），对正在开发 LLM 应用的前端与产品团队具有较高的参考价值。",
+    "score": 8,
+    "tags": [
+      "LLM",
+      "UI设计",
+      "反模式",
+      "前端开发",
+      "人机交互"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-07T21:14:42.326122+00:00"
+}
