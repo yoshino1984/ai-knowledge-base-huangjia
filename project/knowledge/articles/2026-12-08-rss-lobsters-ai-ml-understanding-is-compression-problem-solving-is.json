@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-08-rss-lobsters-ai-ml-understanding-is-compression-problem-solving-is",
+  "title": "Understanding is Compression, Problem-Solving is Search, Intuition is Pattern-Matching",
+  "source": "rss:Lobsters AI ML",
+  "source_url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+  "author": "Lobsters AI ML",
+  "published_at": "2026-12-08T19:55:40.058111+00:00",
+  "collected_at": "2026-12-08T19:55:40.058114+00:00",
+  "summary": "ALEXNOT 是一个纯符号 AI 的极简实验，不使用神经网络，通过离散程序归纳来应对 ARC-AGI 流体推理测试。它受全局工作空间理论和三个认知科学原则启发：理解即压缩、问题解决即搜索、直觉即模式匹配。该工作探索了深度学习缺失的要素，为符号推理与认知建模提供了有价值的对照视角。",
+  "score": 7,
+  "tags": [
+    "符号AI",
+    "ARC-AGI",
+    "程序归纳",
+    "认知科学",
+    "深度学习"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "ALEXNOT 是一个纯符号 AI 的极简实验，不使用神经网络，通过离散程序归纳来应对 ARC-AGI 流体推理测试。它受全局工作空间理论和三个认知科学原则启发：理解即压缩、问题解决即搜索、直觉即模式匹配。该工作探索了深度学习缺失的要素，为符号推理与认知建模提供了有价值的对照视角。",
+    "score": 7,
+    "tags": [
+      "符号AI",
+      "ARC-AGI",
+      "程序归纳",
+      "认知科学",
+      "深度学习"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-08T19:56:21.560451+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-08-rss-lobsters-ai-ml-what-ai-math-is-like-a-look-into-the-sub-n-log-n",
+  "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+  "source": "rss:Lobsters AI ML",
+  "source_url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+  "author": "Lobsters AI ML",
+  "published_at": "2026-12-08T19:55:40.058014+00:00",
+  "collected_at": "2026-12-08T19:55:40.058025+00:00",
+  "summary": "该内容探讨了AI领域中数学研究的独特风格，聚焦于亚n log n乘法算法的原理与意义。它通过具体算法案例揭示了AI数学与经典数学在问题选择、证明风格和直觉驱动上的差异，为理解AI理论工作提供了有价值的视角。",
+  "score": 7,
+  "tags": [
+    "算法",
+    "数学",
+    "AI理论",
+    "乘法算法"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "该内容探讨了AI领域中数学研究的独特风格，聚焦于亚n log n乘法算法的原理与意义。它通过具体算法案例揭示了AI数学与经典数学在问题选择、证明风格和直觉驱动上的差异，为理解AI理论工作提供了有价值的视角。",
+    "score": 7,
+    "tags": [
+      "算法",
+      "数学",
+      "AI理论",
+      "乘法算法"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-08T19:56:21.560440+00:00"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-08-rss-hacker-news-best-ask-hn-is-ai-skill-irrelevant",
+  "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+  "source": "rss:Hacker News Best",
+  "source_url": "https://news.ycombinator.com/item?id=50796504",
+  "author": "Hacker News Best",
+  "published_at": "2026-12-08T19:55:39.861294+00:00",
+  "collected_at": "2026-12-08T19:55:39.861301+00:00",
+  "summary": "该 HN 讨论质疑是否存在真正的“AI 技能”，认为输出质量主要由用户领域知识和模型能力决定，而非工作流、wiki、图数据库或项目管理框架等技巧。作者承认完全不会用 AI 工具会拖后腿，但认为个人化工作流无法把产出质量推高到超出领域知识加模型能力的水平。讨论获得 472 分和 422 条评论，价值在于引发对 AI 使用中人的知识、工具技巧与模型能力之间关系的反思。",
+  "score": 7,
+  "tags": [
+    "AI 技能",
+    "领域知识",
+    "工作流",
+    "模型能力",
+    "HN 讨论"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "该 HN 讨论质疑是否存在真正的“AI 技能”，认为输出质量主要由用户领域知识和模型能力决定，而非工作流、wiki、图数据库或项目管理框架等技巧。作者承认完全不会用 AI 工具会拖后腿，但认为个人化工作流无法把产出质量推高到超出领域知识加模型能力的水平。讨论获得 472 分和 422 条评论，价值在于引发对 AI 使用中人的知识、工具技巧与模型能力之间关系的反思。",
+    "score": 7,
+    "tags": [
+      "AI 技能",
+      "领域知识",
+      "工作流",
+      "模型能力",
+      "HN 讨论"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-08T19:56:21.560419+00:00"
+}

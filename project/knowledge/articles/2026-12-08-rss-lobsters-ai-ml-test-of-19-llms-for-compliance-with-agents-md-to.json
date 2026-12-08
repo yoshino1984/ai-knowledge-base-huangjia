@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-08-rss-lobsters-ai-ml-test-of-19-llms-for-compliance-with-agents-md-to",
+  "title": "Test of 19 LLMs for compliance with AGENTS.md to stop AI-slop",
+  "source": "rss:Lobsters AI ML",
+  "source_url": "https://blog.goose.love/posts/agents-md-benchmarks/",
+  "author": "Lobsters AI ML",
+  "published_at": "2026-12-08T19:55:40.058152+00:00",
+  "collected_at": "2026-12-08T19:55:40.058155+00:00",
+  "summary": "该内容测试了 19 个大型语言模型对 AGENTS.md 规范的遵循程度，旨在遏制 AI 生成的低质量内容（AI-slop）。其价值在于为开发者选择合规模型和制定 AI 输出规范提供实证参考。",
+  "score": 7,
+  "tags": [
+    "LLM评测",
+    "AI合规",
+    "AGENTS.md",
+    "AI-slop"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "该内容测试了 19 个大型语言模型对 AGENTS.md 规范的遵循程度，旨在遏制 AI 生成的低质量内容（AI-slop）。其价值在于为开发者选择合规模型和制定 AI 输出规范提供实证参考。",
+    "score": 7,
+    "tags": [
+      "LLM评测",
+      "AI合规",
+      "AGENTS.md",
+      "AI-slop"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-08T19:56:21.560460+00:00"
+}
