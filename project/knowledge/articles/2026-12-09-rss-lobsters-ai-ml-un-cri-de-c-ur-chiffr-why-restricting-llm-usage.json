@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-09-rss-lobsters-ai-ml-un-cri-de-c-ur-chiffr-why-restricting-llm-usage",
+  "title": "Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad",
+  "source": "rss:Lobsters AI ML",
+  "source_url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+  "author": "Lobsters AI ML",
+  "published_at": "2026-12-09T22:58:09.161425+00:00",
+  "collected_at": "2026-12-09T22:58:09.161432+00:00",
+  "summary": "该文章讨论了限制大型语言模型（LLM）在密码学研究中的使用为何是不良做法，主张开放使用以促进学术自由和创新。核心价值在于呼吁平衡安全顾虑与研究需求，避免过度限制阻碍密码学进步。",
+  "score": 7,
+  "tags": [
+    "LLM",
+    "密码学",
+    "研究政策",
+    "安全"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "该文章讨论了限制大型语言模型（LLM）在密码学研究中的使用为何是不良做法，主张开放使用以促进学术自由和创新。核心价值在于呼吁平衡安全顾虑与研究需求，避免过度限制阻碍密码学进步。",
+    "score": 7,
+    "tags": [
+      "LLM",
+      "密码学",
+      "研究政策",
+      "安全"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-09T22:58:51.762603+00:00"
+}
