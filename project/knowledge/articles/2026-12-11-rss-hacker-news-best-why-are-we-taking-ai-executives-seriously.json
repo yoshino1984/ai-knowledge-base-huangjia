@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-11-rss-hacker-news-best-why-are-we-taking-ai-executives-seriously",
+  "title": "Why are we taking AI executives seriously?",
+  "source": "rss:Hacker News Best",
+  "source_url": "https://news.ycombinator.com/item?id=50822944",
+  "author": "Hacker News Best",
+  "published_at": "2026-12-11T00:54:44.638281+00:00",
+  "collected_at": "2026-12-11T00:54:44.638283+00:00",
+  "summary": "该帖子质疑为何公众和媒体如此认真地对待AI企业高管的言论，指出他们呼吁政府监管AI并非真心，而是为了监管俘获（regulatory capture），即利用监管巩固自身市场地位。文章以讽刺口吻揭示了AI热潮中对企业高管话语的盲目信任问题，引发了对AI治理与资本利益关系的批判性思考。",
+  "score": 7,
+  "tags": [
+    "AI治理",
+    "监管俘获",
+    "科技企业",
+    "公众认知"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "该帖子质疑为何公众和媒体如此认真地对待AI企业高管的言论，指出他们呼吁政府监管AI并非真心，而是为了监管俘获（regulatory capture），即利用监管巩固自身市场地位。文章以讽刺口吻揭示了AI热潮中对企业高管话语的盲目信任问题，引发了对AI治理与资本利益关系的批判性思考。",
+    "score": 7,
+    "tags": [
+      "AI治理",
+      "监管俘获",
+      "科技企业",
+      "公众认知"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11T00:55:29.312333+00:00"
+}

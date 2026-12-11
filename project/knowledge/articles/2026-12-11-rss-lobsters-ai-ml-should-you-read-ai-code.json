@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-11-rss-lobsters-ai-ml-should-you-read-ai-code",
+  "title": "Should you read AI code",
+  "source": "rss:Lobsters AI ML",
+  "source_url": "https://wasp.sh/blog/2026/12/03/should-you-read-ai-code",
+  "author": "Lobsters AI ML",
+  "published_at": "2026-12-11T00:54:44.844735+00:00",
+  "collected_at": "2026-12-11T00:54:44.844745+00:00",
+  "summary": "该内容来自 Lobsters AI ML 社区，标题为 'Should you read AI code'，探讨了是否应该阅读 AI 生成的代码这一话题。其价值在于引发开发者对 AI 代码可读性、信任度及审查必要性的思考，但描述仅包含评论链接，缺乏具体论点。",
+  "score": 5,
+  "tags": [
+    "AI代码",
+    "代码审查",
+    "开发者实践"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "该内容来自 Lobsters AI ML 社区，标题为 'Should you read AI code'，探讨了是否应该阅读 AI 生成的代码这一话题。其价值在于引发开发者对 AI 代码可读性、信任度及审查必要性的思考，但描述仅包含评论链接，缺乏具体论点。",
+    "score": 5,
+    "tags": [
+      "AI代码",
+      "代码审查",
+      "开发者实践"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11T00:55:29.312341+00:00"
+}

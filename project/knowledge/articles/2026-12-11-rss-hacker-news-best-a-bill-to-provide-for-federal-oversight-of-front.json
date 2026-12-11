@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-11-rss-hacker-news-best-a-bill-to-provide-for-federal-oversight-of-front",
+  "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+  "source": "rss:Hacker News Best",
+  "source_url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+  "author": "Hacker News Best",
+  "published_at": "2026-12-11T00:54:44.638207+00:00",
+  "collected_at": "2026-12-11T00:54:44.638217+00:00",
+  "summary": "这是一份由美国众议员 Sara Jacobs 提出的法案 PDF，旨在对前沿 AI 建立联邦层面的监管框架。该内容在 Hacker News 上获得 421 分和 331 条评论，表明 AI 治理与政策监管是技术社区高度关注的议题，对了解美国 AI 立法动向具有参考价值。",
+  "score": 7,
+  "tags": [
+    "AI 监管",
+    "前沿 AI",
+    "立法政策",
+    "AI 治理"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "这是一份由美国众议员 Sara Jacobs 提出的法案 PDF，旨在对前沿 AI 建立联邦层面的监管框架。该内容在 Hacker News 上获得 421 分和 331 条评论，表明 AI 治理与政策监管是技术社区高度关注的议题，对了解美国 AI 立法动向具有参考价值。",
+    "score": 7,
+    "tags": [
+      "AI 监管",
+      "前沿 AI",
+      "立法政策",
+      "AI 治理"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-11T00:55:29.312306+00:00"
+}
