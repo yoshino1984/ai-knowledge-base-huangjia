@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-12-rss-lobsters-ai-ml-a-statement-from-cryptography-researchers",
+  "title": "A Statement from Cryptography Researchers",
+  "source": "rss:Lobsters AI ML",
+  "source_url": "https://cryptography-letter.ai/",
+  "author": "Lobsters AI ML",
+  "published_at": "2026-12-12T01:00:33.244644+00:00",
+  "collected_at": "2026-12-12T01:00:33.244645+00:00",
+  "summary": "这是一篇来自密码学研究者的声明，通过 Lobsters AI ML 社区分享，讨论密码学领域的重要立场或关切。由于描述仅包含评论链接，具体内容需访问原文，但其价值在于提供密码学专家对相关技术或政策的权威观点。",
+  "score": 7,
+  "tags": [
+    "cryptography",
+    "security",
+    "research"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "这是一篇来自密码学研究者的声明，通过 Lobsters AI ML 社区分享，讨论密码学领域的重要立场或关切。由于描述仅包含评论链接，具体内容需访问原文，但其价值在于提供密码学专家对相关技术或政策的权威观点。",
+    "score": 7,
+    "tags": [
+      "cryptography",
+      "security",
+      "research"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-12T01:01:24.645300+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-12-rss-lobsters-ai-ml-why-agentic-coding-feels-more-draining-than-manu",
+  "title": "Why Agentic Coding Feels More Draining Than Manual Coding",
+  "source": "rss:Lobsters AI ML",
+  "source_url": "https://research.google/pubs/why-agentic-coding-feels-more-draining-than-manual-coding/",
+  "author": "Lobsters AI ML",
+  "published_at": "2026-12-12T01:00:33.244591+00:00",
+  "collected_at": "2026-12-12T01:00:33.244600+00:00",
+  "summary": "该文章探讨了为什么使用 AI 代理进行编程（agentic coding）比传统手动编程更令人疲惫，分析了认知负荷、上下文切换和持续监督等潜在原因。其价值在于帮助开发者理解 AI 辅助编程的隐性成本，并优化工作流程以减轻疲劳。",
+  "score": 7,
+  "tags": [
+    "agentic-coding",
+    "developer-experience",
+    "cognitive-load",
+    "AI-assisted-development"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "该文章探讨了为什么使用 AI 代理进行编程（agentic coding）比传统手动编程更令人疲惫，分析了认知负荷、上下文切换和持续监督等潜在原因。其价值在于帮助开发者理解 AI 辅助编程的隐性成本，并优化工作流程以减轻疲劳。",
+    "score": 7,
+    "tags": [
+      "agentic-coding",
+      "developer-experience",
+      "cognitive-load",
+      "AI-assisted-development"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-12T01:01:24.645289+00:00"
+}

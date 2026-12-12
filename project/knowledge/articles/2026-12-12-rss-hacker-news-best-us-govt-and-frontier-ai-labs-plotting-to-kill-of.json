@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-12-rss-hacker-news-best-us-govt-and-frontier-ai-labs-plotting-to-kill-of",
+  "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+  "source": "rss:Hacker News Best",
+  "source_url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+  "author": "Hacker News Best",
+  "published_at": "2026-12-12T01:00:32.974245+00:00",
+  "collected_at": "2026-12-12T01:00:32.974247+00:00",
+  "summary": "该内容讨论美国政府与前沿AI实验室可能联手限制开源权重AI模型的发展，引发对AI开放生态和监管政策的争议。高热度讨论（925点、478评论）反映了社区对开源AI未来和监管干预的强烈关注。",
+  "score": 7,
+  "tags": [
+    "AI政策",
+    "开源模型",
+    "监管",
+    "AI安全"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "该内容讨论美国政府与前沿AI实验室可能联手限制开源权重AI模型的发展，引发对AI开放生态和监管政策的争议。高热度讨论（925点、478评论）反映了社区对开源AI未来和监管干预的强烈关注。",
+    "score": 7,
+    "tags": [
+      "AI政策",
+      "开源模型",
+      "监管",
+      "AI安全"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-12T01:01:24.645283+00:00"
+}

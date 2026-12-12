@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-12-rss-hacker-news-best-openface-a-permanent-archive-for-open-source-ai",
+  "title": "OpenFace – A permanent archive for open-source AI models",
+  "source": "rss:Hacker News Best",
+  "source_url": "https://openface.co/",
+  "author": "Hacker News Best",
+  "published_at": "2026-12-12T01:00:32.974180+00:00",
+  "collected_at": "2026-12-12T01:00:32.974187+00:00",
+  "summary": "OpenFace 是一个面向开源 AI 模型的永久归档平台，旨在为开源模型提供长期可访问的存储与引用入口。该项目在 Hacker News 上获得 858 分和 176 条评论，反映出社区对开源模型可持续保存与可复现性的高度关注。其价值在于缓解模型链接失效、版本丢失等问题，提升开源 AI 生态的长期可维护性。",
+  "score": 7,
+  "tags": [
+    "开源模型",
+    "模型归档",
+    "AI基础设施",
+    "可复现性"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "OpenFace 是一个面向开源 AI 模型的永久归档平台，旨在为开源模型提供长期可访问的存储与引用入口。该项目在 Hacker News 上获得 858 分和 176 条评论，反映出社区对开源模型可持续保存与可复现性的高度关注。其价值在于缓解模型链接失效、版本丢失等问题，提升开源 AI 生态的长期可维护性。",
+    "score": 7,
+    "tags": [
+      "开源模型",
+      "模型归档",
+      "AI基础设施",
+      "可复现性"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-12T01:01:24.645254+00:00"
+}
