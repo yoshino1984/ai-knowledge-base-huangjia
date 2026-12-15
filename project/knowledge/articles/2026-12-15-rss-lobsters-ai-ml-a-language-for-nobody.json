@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-15-rss-lobsters-ai-ml-a-language-for-nobody",
+  "title": "A Language For Nobody",
+  "source": "rss:Lobsters AI ML",
+  "source_url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+  "author": "Lobsters AI ML",
+  "published_at": "2026-12-15T04:17:40.630440+00:00",
+  "collected_at": "2026-12-15T04:17:40.630441+00:00",
+  "summary": "该条目来自 Lobsters AI/ML 社区，标题为“A Language For Nobody”，但描述仅包含指向评论页的链接，未提供正文内容。其价值在于引导读者前往社区讨论，可能涉及某种小众或非主流语言/技术话题，但具体技术细节无法从现有信息中确认。",
+  "score": 3,
+  "tags": [
+    "community-discussion",
+    "programming-languages",
+    "lobsters"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "该条目来自 Lobsters AI/ML 社区，标题为“A Language For Nobody”，但描述仅包含指向评论页的链接，未提供正文内容。其价值在于引导读者前往社区讨论，可能涉及某种小众或非主流语言/技术话题，但具体技术细节无法从现有信息中确认。",
+    "score": 3,
+    "tags": [
+      "community-discussion",
+      "programming-languages",
+      "lobsters"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-15T04:18:17.008488+00:00"
+}
