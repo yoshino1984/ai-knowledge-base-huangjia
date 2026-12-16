@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-16-rss-hacker-news-best-10-years-after-stop-training-radiologists-ai-fai",
+  "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+  "source": "rss:Hacker News Best",
+  "source_url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+  "author": "Hacker News Best",
+  "published_at": "2026-12-16T18:33:33.353003+00:00",
+  "collected_at": "2026-12-16T18:33:33.353005+00:00",
+  "summary": "该文章回顾了十年前“停止训练放射科医生”的预言，指出当前AI在完整CT报告生成任务上仍有81-93%的失败率，揭示了基准测试高分与真实临床报告生成之间的巨大差距。其价值在于警示AI医疗应用需关注端到端真实场景的可靠性，而非仅依赖局部指标。",
+  "score": 8,
+  "tags": [
+    "医疗AI",
+    "放射学",
+    "基准测试",
+    "临床落地"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "该文章回顾了十年前“停止训练放射科医生”的预言，指出当前AI在完整CT报告生成任务上仍有81-93%的失败率，揭示了基准测试高分与真实临床报告生成之间的巨大差距。其价值在于警示AI医疗应用需关注端到端真实场景的可靠性，而非仅依赖局部指标。",
+    "score": 8,
+    "tags": [
+      "医疗AI",
+      "放射学",
+      "基准测试",
+      "临床落地"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-16T18:34:11.530699+00:00"
+}

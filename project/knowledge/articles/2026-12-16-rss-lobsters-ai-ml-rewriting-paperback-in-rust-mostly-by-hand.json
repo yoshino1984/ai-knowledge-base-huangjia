@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-16-rss-lobsters-ai-ml-rewriting-paperback-in-rust-mostly-by-hand",
+  "title": "Rewriting Paperback in Rust, mostly by hand",
+  "source": "rss:Lobsters AI ML",
+  "source_url": "https://quin.fyi/posts/paperback-rust.html",
+  "author": "Lobsters AI ML",
+  "published_at": "2026-12-16T18:33:33.790784+00:00",
+  "collected_at": "2026-12-16T18:33:33.790787+00:00",
+  "summary": "该文章讨论将 Paperback 项目用 Rust 重写的过程，且大部分工作由手工完成而非依赖自动化工具。其价值在于分享手工重写大型项目时的工程决策、迁移策略与 Rust 实践经验，对关注系统级重写和代码迁移的开发者有参考意义。",
+  "score": 7,
+  "tags": [
+    "Rust",
+    "代码重写",
+    "软件迁移",
+    "工程实践"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "该文章讨论将 Paperback 项目用 Rust 重写的过程，且大部分工作由手工完成而非依赖自动化工具。其价值在于分享手工重写大型项目时的工程决策、迁移策略与 Rust 实践经验，对关注系统级重写和代码迁移的开发者有参考意义。",
+    "score": 7,
+    "tags": [
+      "Rust",
+      "代码重写",
+      "软件迁移",
+      "工程实践"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-16T18:34:11.530742+00:00"
+}

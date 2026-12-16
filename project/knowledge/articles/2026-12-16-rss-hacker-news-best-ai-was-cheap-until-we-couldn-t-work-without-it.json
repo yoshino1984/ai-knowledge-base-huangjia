@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-16-rss-hacker-news-best-ai-was-cheap-until-we-couldn-t-work-without-it",
+  "title": "AI was cheap until we couldn't work without it",
+  "source": "rss:Hacker News Best",
+  "source_url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+  "author": "Hacker News Best",
+  "published_at": "2026-12-16T18:33:33.353116+00:00",
+  "collected_at": "2026-12-16T18:33:33.353118+00:00",
+  "summary": "该文章探讨了 AI 工具从早期低成本使用到如今成为工作流程中不可或缺的依赖，导致成本上升和锁定效应的现象。它揭示了 AI 服务定价策略的转变以及用户在工作依赖形成后议价能力下降的风险，对评估 AI 工具的长期成本和战略依赖具有参考价值。",
+  "score": 7,
+  "tags": [
+    "AI 经济学",
+    "技术依赖",
+    "SaaS 定价",
+    "工作流程"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "该文章探讨了 AI 工具从早期低成本使用到如今成为工作流程中不可或缺的依赖，导致成本上升和锁定效应的现象。它揭示了 AI 服务定价策略的转变以及用户在工作依赖形成后议价能力下降的风险，对评估 AI 工具的长期成本和战略依赖具有参考价值。",
+    "score": 7,
+    "tags": [
+      "AI 经济学",
+      "技术依赖",
+      "SaaS 定价",
+      "工作流程"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-16T18:34:11.530714+00:00"
+}

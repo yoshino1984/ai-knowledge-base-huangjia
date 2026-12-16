@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-16-rss-lobsters-ai-ml-subexponential-l-1-2-sqrt-12-elliptic-curve-disc",
+  "title": "Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms",
+  "source": "rss:Lobsters AI ML",
+  "source_url": "https://hexagonmath.org/pdf/2612.02490v1",
+  "author": "Lobsters AI ML",
+  "published_at": "2026-12-16T18:33:33.790731+00:00",
+  "collected_at": "2026-12-16T18:33:33.790739+00:00",
+  "summary": "该内容介绍了一种新的椭圆曲线离散对数（ECDL）算法，其复杂度达到真正的 L[1/2, sqrt(12)] 亚指数级别，但常数极大，目前不具实际威胁。算法是确定性的，未来可能通过随机化或启发式优化加速；同时指出 secp256k1 因额外自同态而比 P-256 和 Curve25519 更易受攻击（L[1/2, sqrt(6)]）。",
+  "score": 7,
+  "tags": [
+    "elliptic-curve",
+    "cryptography",
+    "discrete-logarithm",
+    "algorithm"
+  ],
+  "audience": "advanced",
+  "analysis": {
+    "summary": "该内容介绍了一种新的椭圆曲线离散对数（ECDL）算法，其复杂度达到真正的 L[1/2, sqrt(12)] 亚指数级别，但常数极大，目前不具实际威胁。算法是确定性的，未来可能通过随机化或启发式优化加速；同时指出 secp256k1 因额外自同态而比 P-256 和 Curve25519 更易受攻击（L[1/2, sqrt(6)]）。",
+    "score": 7,
+    "tags": [
+      "elliptic-curve",
+      "cryptography",
+      "discrete-logarithm",
+      "algorithm"
+    ],
+    "audience": "advanced",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-16T18:34:11.530735+00:00"
+}

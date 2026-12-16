@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-16-rss-hacker-news-best-ai-attack-tools-are-making-margin-calls-on-tech",
+  "title": "AI attack tools are making margin calls on tech debt",
+  "source": "rss:Hacker News Best",
+  "source_url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+  "author": "Hacker News Best",
+  "published_at": "2026-12-16T18:33:33.353062+00:00",
+  "collected_at": "2026-12-16T18:33:33.353065+00:00",
+  "summary": "本文讨论 AI 驱动的攻击工具正在迫使企业为长期积累的技术债务付出代价，类似金融中的追加保证金。文章强调，自动化攻击降低了攻击门槛并放大了遗留系统与安全欠账的风险，对技术决策者和安全从业者具有警示价值。",
+  "score": 8,
+  "tags": [
+    "AI安全",
+    "技术债务",
+    "网络安全",
+    "攻击自动化"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "本文讨论 AI 驱动的攻击工具正在迫使企业为长期积累的技术债务付出代价，类似金融中的追加保证金。文章强调，自动化攻击降低了攻击门槛并放大了遗留系统与安全欠账的风险，对技术决策者和安全从业者具有警示价值。",
+    "score": 8,
+    "tags": [
+      "AI安全",
+      "技术债务",
+      "网络安全",
+      "攻击自动化"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-16T18:34:11.530707+00:00"
+}

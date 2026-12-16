@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-16-rss-hacker-news-best-google-to-pay-1b-let-schools-opt-out-of-ai-mode",
+  "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+  "source": "rss:Hacker News Best",
+  "source_url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+  "author": "Hacker News Best",
+  "published_at": "2026-12-16T18:33:33.352928+00:00",
+  "collected_at": "2026-12-16T18:33:33.352938+00:00",
+  "summary": "Google 与美国 FTC 达成和解，将支付 10 亿美元并允许学校选择退出其 AI 模式，这是针对教育场景 AI 部署与未成年人保护的重要监管案例。该事件凸显了 AI 产品在校园应用中的合规、隐私与家长/学校控制权问题，对 AI 产品设计和监管趋势具有参考价值。",
+  "score": 7,
+  "tags": [
+    "AI监管",
+    "教育科技",
+    "隐私合规",
+    "Google",
+    "FTC和解"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "Google 与美国 FTC 达成和解，将支付 10 亿美元并允许学校选择退出其 AI 模式，这是针对教育场景 AI 部署与未成年人保护的重要监管案例。该事件凸显了 AI 产品在校园应用中的合规、隐私与家长/学校控制权问题，对 AI 产品设计和监管趋势具有参考价值。",
+    "score": 7,
+    "tags": [
+      "AI监管",
+      "教育科技",
+      "隐私合规",
+      "Google",
+      "FTC和解"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-16T18:34:11.530674+00:00"
+}
