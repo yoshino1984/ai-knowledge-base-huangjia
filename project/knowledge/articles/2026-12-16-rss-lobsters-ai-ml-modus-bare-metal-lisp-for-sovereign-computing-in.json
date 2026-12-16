@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-16-rss-lobsters-ai-ml-modus-bare-metal-lisp-for-sovereign-computing-in",
+  "title": "modus: bare metal lisp for sovereign computing in the infinite zero-day future",
+  "source": "rss:Lobsters AI ML",
+  "source_url": "https://modus-lisp.github.io/",
+  "author": "Lobsters AI ML",
+  "published_at": "2026-12-16T03:21:14.229983+00:00",
+  "collected_at": "2026-12-16T03:21:14.229995+00:00",
+  "summary": "modus 是一个自举的 Common Lisp 实现，可直接在裸机或 QEMU 上启动进入带有网络、SSH 和加密功能的 Lisp REPL，无需底层操作系统，同时也能作为 SBCL 兼容命令运行在 Linux、Windows 和 macOS 上。其编译器面向可移植虚拟机（MVM），并提供九种 CPU 架构的原生翻译器，旨在实现主权计算和应对无限零日未来。",
+  "score": 7,
+  "tags": [
+    "Common Lisp",
+    "bare metal",
+    "self-hosting",
+    "virtual machine",
+    "sovereign computing"
+  ],
+  "audience": "advanced",
+  "analysis": {
+    "summary": "modus 是一个自举的 Common Lisp 实现，可直接在裸机或 QEMU 上启动进入带有网络、SSH 和加密功能的 Lisp REPL，无需底层操作系统，同时也能作为 SBCL 兼容命令运行在 Linux、Windows 和 macOS 上。其编译器面向可移植虚拟机（MVM），并提供九种 CPU 架构的原生翻译器，旨在实现主权计算和应对无限零日未来。",
+    "score": 7,
+    "tags": [
+      "Common Lisp",
+      "bare metal",
+      "self-hosting",
+      "virtual machine",
+      "sovereign computing"
+    ],
+    "audience": "advanced",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-16T03:21:49.492773+00:00"
+}
