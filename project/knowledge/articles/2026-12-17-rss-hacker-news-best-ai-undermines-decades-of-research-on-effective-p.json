@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-17-rss-hacker-news-best-ai-undermines-decades-of-research-on-effective-p",
+  "title": "AI undermines decades of research on effective problem solving",
+  "source": "rss:Hacker News Best",
+  "source_url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+  "author": "Hacker News Best",
+  "published_at": "2026-12-17T14:46:27.998747+00:00",
+  "collected_at": "2026-12-17T14:46:27.998754+00:00",
+  "summary": "该文章来自 fast.ai，探讨 AI 如何削弱数十年来关于有效问题解决的研究成果，指出 AI 可能改变人们发现和定义问题的能力，对问题解决方法论产生深远影响。文章在 Hacker News 上获得 560 分和 232 条评论，引发广泛讨论，具有较高的技术社区关注度和思辨价值。",
+  "score": 8,
+  "tags": [
+    "AI 影响",
+    "问题解决",
+    "技术评论",
+    "Hacker News"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "该文章来自 fast.ai，探讨 AI 如何削弱数十年来关于有效问题解决的研究成果，指出 AI 可能改变人们发现和定义问题的能力，对问题解决方法论产生深远影响。文章在 Hacker News 上获得 560 分和 232 条评论，引发广泛讨论，具有较高的技术社区关注度和思辨价值。",
+    "score": 8,
+    "tags": [
+      "AI 影响",
+      "问题解决",
+      "技术评论",
+      "Hacker News"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-17T14:47:14.592291+00:00"
+}
