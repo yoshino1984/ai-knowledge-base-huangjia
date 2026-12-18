@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-18-rss-hacker-news-best-show-hn-i-m-80-and-built-a-wisdom-playground-wit",
+  "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+  "source": "rss:Hacker News Best",
+  "source_url": "https://wisdomtable.ai/",
+  "author": "Hacker News Best",
+  "published_at": "2026-12-18T14:32:50.333626+00:00",
+  "collected_at": "2026-12-18T14:32:50.333635+00:00",
+  "summary": "一位80岁非程序员用Claude在iPad上开发了一个AI智慧对话平台，用户可选择最多10位历史或虚构人物（如佛陀、耶稣、护士等）共同回答人生问题，并生成观点总结。项目展示了AI辅助开发对非技术人员的赋能，以及将AI用于哲学反思和智慧探索的创新应用。",
+  "score": 7,
+  "tags": [
+    "AI辅助开发",
+    "哲学对话",
+    "非程序员开发",
+    "Claude",
+    "智慧探索"
+  ],
+  "audience": "beginner",
+  "analysis": {
+    "summary": "一位80岁非程序员用Claude在iPad上开发了一个AI智慧对话平台，用户可选择最多10位历史或虚构人物（如佛陀、耶稣、护士等）共同回答人生问题，并生成观点总结。项目展示了AI辅助开发对非技术人员的赋能，以及将AI用于哲学反思和智慧探索的创新应用。",
+    "score": 7,
+    "tags": [
+      "AI辅助开发",
+      "哲学对话",
+      "非程序员开发",
+      "Claude",
+      "智慧探索"
+    ],
+    "audience": "beginner",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-18T14:33:26.284861+00:00"
+}
