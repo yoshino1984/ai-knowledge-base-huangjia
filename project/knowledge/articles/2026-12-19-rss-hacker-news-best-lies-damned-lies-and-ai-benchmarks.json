@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-19-rss-hacker-news-best-lies-damned-lies-and-ai-benchmarks",
+  "title": "Lies, damned lies, and AI benchmarks",
+  "source": "rss:Hacker News Best",
+  "source_url": "https://hamel.dev/blog/posts/benchmarks/",
+  "author": "Hacker News Best",
+  "published_at": "2026-12-19T13:44:28.753990+00:00",
+  "collected_at": "2026-12-19T13:44:28.753993+00:00",
+  "summary": "这篇文章批判性地审视了 AI 基准测试的局限性，指出基准分数往往被误用、夸大或脱离实际应用场景，从而产生误导性结论。作者强调需要更严谨的评估方法，并提醒读者关注基准测试背后的假设与陷阱，对 AI 从业者和决策者具有重要的反思价值。",
+  "score": 8,
+  "tags": [
+    "AI benchmarks",
+    "evaluation",
+    "critique",
+    "methodology"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "这篇文章批判性地审视了 AI 基准测试的局限性，指出基准分数往往被误用、夸大或脱离实际应用场景，从而产生误导性结论。作者强调需要更严谨的评估方法，并提醒读者关注基准测试背后的假设与陷阱，对 AI 从业者和决策者具有重要的反思价值。",
+    "score": 8,
+    "tags": [
+      "AI benchmarks",
+      "evaluation",
+      "critique",
+      "methodology"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-19T13:45:09.366145+00:00"
+}

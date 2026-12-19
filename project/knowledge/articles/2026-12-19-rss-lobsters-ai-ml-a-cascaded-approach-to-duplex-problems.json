@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-19-rss-lobsters-ai-ml-a-cascaded-approach-to-duplex-problems",
+  "title": "A Cascaded Approach to Duplex Problems",
+  "source": "rss:Lobsters AI ML",
+  "source_url": "https://avartha.ai/blog/cascaded-approach-to-duplex/",
+  "author": "Lobsters AI ML",
+  "published_at": "2026-12-19T13:44:29.082615+00:00",
+  "collected_at": "2026-12-19T13:44:29.082617+00:00",
+  "summary": "该内容讨论了一种用于解决全双工问题的级联方法，可能涉及将复杂任务分解为多个阶段或模型串联处理。其价值在于提供了一种系统化的架构思路，有助于提升全双工场景下的交互质量与效率。",
+  "score": 7,
+  "tags": [
+    "全双工",
+    "级联方法",
+    "架构设计"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "该内容讨论了一种用于解决全双工问题的级联方法，可能涉及将复杂任务分解为多个阶段或模型串联处理。其价值在于提供了一种系统化的架构思路，有助于提升全双工场景下的交互质量与效率。",
+    "score": 7,
+    "tags": [
+      "全双工",
+      "级联方法",
+      "架构设计"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-19T13:45:09.366159+00:00"
+}
