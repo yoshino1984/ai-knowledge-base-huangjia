@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-20-rss-lobsters-ai-ml-la-faute-l-algo",
+  "title": "La Faute à L'Algo",
+  "source": "rss:Lobsters AI ML",
+  "source_url": "https://vimeo.com/showcase/10072326",
+  "author": "Lobsters AI ML",
+  "published_at": "2026-12-20T13:57:40.360167+00:00",
+  "collected_at": "2026-12-20T13:57:40.360168+00:00",
+  "summary": "该内容来自 Lobsters AI ML 社区，标题为“La Faute à L'Algo”（法语，意为“算法的错”），但描述仅包含指向评论页的链接，未提供具体技术细节。其价值可能在于引发对算法责任、偏见或社会影响的讨论，但信息有限，需访问原链接获取完整内容。",
+  "score": 5,
+  "tags": [
+    "algorithmic accountability",
+    "AI ethics",
+    "discussion"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "该内容来自 Lobsters AI ML 社区，标题为“La Faute à L'Algo”（法语，意为“算法的错”），但描述仅包含指向评论页的链接，未提供具体技术细节。其价值可能在于引发对算法责任、偏见或社会影响的讨论，但信息有限，需访问原链接获取完整内容。",
+    "score": 5,
+    "tags": [
+      "algorithmic accountability",
+      "AI ethics",
+      "discussion"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-20T13:58:24.423613+00:00"
+}

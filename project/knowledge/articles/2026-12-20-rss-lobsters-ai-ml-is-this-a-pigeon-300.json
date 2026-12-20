@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-20-rss-lobsters-ai-ml-is-this-a-pigeon-300",
+  "title": "Is this a pigeon? (×300)",
+  "source": "rss:Lobsters AI ML",
+  "source_url": "https://johnlian.net/posts/wingdex/",
+  "author": "Lobsters AI ML",
+  "published_at": "2026-12-20T13:57:40.360128+00:00",
+  "collected_at": "2026-12-20T13:57:40.360135+00:00",
+  "summary": "该内容来自 Lobsters AI/ML 板块，标题为“Is this a pigeon? (×300)”，描述仅包含指向讨论页的链接，未提供具体技术细节。其价值可能在于引发关于 AI 模型识别能力、数据集偏差或视觉问答局限性的社区讨论，但当前信息不足以深入分析。",
+  "score": 3,
+  "tags": [
+    "AI",
+    "computer vision",
+    "community discussion"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "该内容来自 Lobsters AI/ML 板块，标题为“Is this a pigeon? (×300)”，描述仅包含指向讨论页的链接，未提供具体技术细节。其价值可能在于引发关于 AI 模型识别能力、数据集偏差或视觉问答局限性的社区讨论，但当前信息不足以深入分析。",
+    "score": 3,
+    "tags": [
+      "AI",
+      "computer vision",
+      "community discussion"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-20T13:58:24.423586+00:00"
+}
