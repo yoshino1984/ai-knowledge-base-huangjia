@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-21-rss-hacker-news-best-cancel-claude-and-keep-ai-research-open",
+  "title": "Cancel Claude and Keep AI Research Open",
+  "source": "rss:Hacker News Best",
+  "source_url": "https://dumpclaude.com/",
+  "author": "Hacker News Best",
+  "published_at": "2026-12-21T17:25:47.330109+00:00",
+  "collected_at": "2026-12-21T17:25:47.330110+00:00",
+  "summary": "该文章来自 Hacker News 热门讨论，标题为“取消 Claude 并保持 AI 研究开放”，指向 dumpclaude.com，可能呼吁抵制 Anthropic 的 Claude 并倡导 AI 研究开放。内容获得 288 分和 64 条评论，反映了社区对 AI 公司封闭策略的关注与争议。",
+  "score": 6,
+  "tags": [
+    "AI 伦理",
+    "开源 AI",
+    "Anthropic",
+    "社区讨论"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "该文章来自 Hacker News 热门讨论，标题为“取消 Claude 并保持 AI 研究开放”，指向 dumpclaude.com，可能呼吁抵制 Anthropic 的 Claude 并倡导 AI 研究开放。内容获得 288 分和 64 条评论，反映了社区对 AI 公司封闭策略的关注与争议。",
+    "score": 6,
+    "tags": [
+      "AI 伦理",
+      "开源 AI",
+      "Anthropic",
+      "社区讨论"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-21T17:26:23.166919+00:00"
+}
