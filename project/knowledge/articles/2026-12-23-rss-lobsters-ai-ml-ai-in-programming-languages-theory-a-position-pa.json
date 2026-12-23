@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-23-rss-lobsters-ai-ml-ai-in-programming-languages-theory-a-position-pa",
+  "title": "AI in programming languages theory: a position paper",
+  "source": "rss:Lobsters AI ML",
+  "source_url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
+  "author": "Lobsters AI ML",
+  "published_at": "2026-12-23T15:23:33.475882+00:00",
+  "collected_at": "2026-12-23T15:23:33.475884+00:00",
+  "summary": "这是一篇关于人工智能在编程语言理论中应用的立场论文，探讨了 AI 技术如何影响和重塑编程语言理论的研究方向。文章为 PL 理论研究者提供了对 AI 与形式化方法交叉领域的观点与思考，具有一定的前瞻性和讨论价值。",
+  "score": 6,
+  "tags": [
+    "programming-languages",
+    "theory",
+    "position-paper",
+    "AI"
+  ],
+  "audience": "advanced",
+  "analysis": {
+    "summary": "这是一篇关于人工智能在编程语言理论中应用的立场论文，探讨了 AI 技术如何影响和重塑编程语言理论的研究方向。文章为 PL 理论研究者提供了对 AI 与形式化方法交叉领域的观点与思考，具有一定的前瞻性和讨论价值。",
+    "score": 6,
+    "tags": [
+      "programming-languages",
+      "theory",
+      "position-paper",
+      "AI"
+    ],
+    "audience": "advanced",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-23T15:24:08.455070+00:00"
+}

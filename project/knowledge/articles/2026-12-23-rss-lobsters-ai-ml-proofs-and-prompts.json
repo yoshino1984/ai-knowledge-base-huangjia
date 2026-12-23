@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-23-rss-lobsters-ai-ml-proofs-and-prompts",
+  "title": "Proofs and Prompts",
+  "source": "rss:Lobsters AI ML",
+  "source_url": "https://proofsandprompts.com/",
+  "author": "Lobsters AI ML",
+  "published_at": "2026-12-23T15:23:33.475842+00:00",
+  "collected_at": "2026-12-23T15:23:33.475845+00:00",
+  "summary": "该条目来自 Lobsters AI/ML 板块，标题为“Proofs and Prompts”，但描述仅包含指向评论区的链接，未提供正文内容。其潜在价值在于可能探讨形式化证明与提示工程之间的关系，但当前信息不足以深入评估。",
+  "score": 4,
+  "tags": [
+    "prompt-engineering",
+    "formal-proofs",
+    "ai-ml"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "该条目来自 Lobsters AI/ML 板块，标题为“Proofs and Prompts”，但描述仅包含指向评论区的链接，未提供正文内容。其潜在价值在于可能探讨形式化证明与提示工程之间的关系，但当前信息不足以深入评估。",
+    "score": 4,
+    "tags": [
+      "prompt-engineering",
+      "formal-proofs",
+      "ai-ml"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-23T15:24:08.455060+00:00"
+}
