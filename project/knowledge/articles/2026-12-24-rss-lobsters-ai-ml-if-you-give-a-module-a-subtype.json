@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-24-rss-lobsters-ai-ml-if-you-give-a-module-a-subtype",
+  "title": "If You Give a Module a Subtype",
+  "source": "rss:Lobsters AI ML",
+  "source_url": "https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html",
+  "author": "Lobsters AI ML",
+  "published_at": "2026-12-24T15:17:16.480905+00:00",
+  "collected_at": "2026-12-24T15:17:16.480913+00:00",
+  "summary": "该内容来自 Lobsters AI/ML 社区，标题为《If You Give a Module a Subtype》，讨论编程语言类型系统中的模块子类型（module subtyping）问题，涉及模块系统与类型理论的交互。由于描述仅包含评论链接，缺乏正文细节，其核心价值在于引发对模块子类型化设计取舍的讨论。",
+  "score": 6,
+  "tags": [
+    "type systems",
+    "module systems",
+    "programming languages"
+  ],
+  "audience": "advanced",
+  "analysis": {
+    "summary": "该内容来自 Lobsters AI/ML 社区，标题为《If You Give a Module a Subtype》，讨论编程语言类型系统中的模块子类型（module subtyping）问题，涉及模块系统与类型理论的交互。由于描述仅包含评论链接，缺乏正文细节，其核心价值在于引发对模块子类型化设计取舍的讨论。",
+    "score": 6,
+    "tags": [
+      "type systems",
+      "module systems",
+      "programming languages"
+    ],
+    "audience": "advanced",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-24T15:17:58.537468+00:00"
+}
