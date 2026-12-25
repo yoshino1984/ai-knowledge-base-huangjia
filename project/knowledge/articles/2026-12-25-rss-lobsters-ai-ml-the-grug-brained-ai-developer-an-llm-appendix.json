@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-25-rss-lobsters-ai-ml-the-grug-brained-ai-developer-an-llm-appendix",
+  "title": "The Grug Brained AI-Developer: An LLM appendix",
+  "source": "rss:Lobsters AI ML",
+  "source_url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+  "author": "Lobsters AI ML",
+  "published_at": "2026-12-25T15:22:26.961910+00:00",
+  "collected_at": "2026-12-25T15:22:26.961916+00:00",
+  "summary": "该文章是《Grug Brained AI-Developer》的附录，以幽默的“Grug”风格探讨了LLM在AI开发中的角色与局限性，强调开发者应保持简单实用的心态，避免过度复杂化。内容为开发者提供了关于如何理性看待和使用LLM的实用建议，具有一定的启发性和娱乐性。",
+  "score": 6,
+  "tags": [
+    "LLM",
+    "AI开发",
+    "开发者心态",
+    "幽默"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "该文章是《Grug Brained AI-Developer》的附录，以幽默的“Grug”风格探讨了LLM在AI开发中的角色与局限性，强调开发者应保持简单实用的心态，避免过度复杂化。内容为开发者提供了关于如何理性看待和使用LLM的实用建议，具有一定的启发性和娱乐性。",
+    "score": 6,
+    "tags": [
+      "LLM",
+      "AI开发",
+      "开发者心态",
+      "幽默"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-25T15:23:06.303093+00:00"
+}

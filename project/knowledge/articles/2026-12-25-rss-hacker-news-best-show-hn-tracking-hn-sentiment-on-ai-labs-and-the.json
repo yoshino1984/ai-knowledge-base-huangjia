@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-25-rss-hacker-news-best-show-hn-tracking-hn-sentiment-on-ai-labs-and-the",
+  "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+  "source": "rss:Hacker News Best",
+  "source_url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+  "author": "Hacker News Best",
+  "published_at": "2026-12-25T15:22:26.786839+00:00",
+  "collected_at": "2026-12-25T15:22:26.786840+00:00",
+  "summary": "该项目通过分析 Hacker News 上关于 AI 实验室及其模型的讨论，量化社区对各家 AI 实验室和模型的情感倾向。它提供了一个基于真实社区反馈的舆情追踪工具，有助于了解技术社区对不同 AI 产品的态度变化。",
+  "score": 7,
+  "tags": [
+    "AI 舆情分析",
+    "Hacker News",
+    "情感分析",
+    "AI 实验室"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "该项目通过分析 Hacker News 上关于 AI 实验室及其模型的讨论，量化社区对各家 AI 实验室和模型的情感倾向。它提供了一个基于真实社区反馈的舆情追踪工具，有助于了解技术社区对不同 AI 产品的态度变化。",
+    "score": 7,
+    "tags": [
+      "AI 舆情分析",
+      "Hacker News",
+      "情感分析",
+      "AI 实验室"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-25T15:23:06.303088+00:00"
+}
