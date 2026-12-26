@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-26-rss-lobsters-ai-ml-handwritten-digit-recognition",
+  "title": "Handwritten Digit Recognition",
+  "source": "rss:Lobsters AI ML",
+  "source_url": "https://code.jsoftware.com/wiki/Essays/Handwritten_Digit_Recognition",
+  "author": "Lobsters AI ML",
+  "published_at": "2026-12-26T14:35:39.187678+00:00",
+  "collected_at": "2026-12-26T14:35:39.187686+00:00",
+  "summary": "这是一条来自 Lobsters AI/ML 板块的手写数字识别（Handwritten Digit Recognition）讨论帖，内容以评论区链接为主，未提供具体技术细节。其价值在于汇集社区对该经典机器学习任务的讨论与经验分享，适合作为入门或延伸阅读的线索。",
+  "score": 5,
+  "tags": [
+    "handwritten-digit-recognition",
+    "machine-learning",
+    "community-discussion"
+  ],
+  "audience": "beginner",
+  "analysis": {
+    "summary": "这是一条来自 Lobsters AI/ML 板块的手写数字识别（Handwritten Digit Recognition）讨论帖，内容以评论区链接为主，未提供具体技术细节。其价值在于汇集社区对该经典机器学习任务的讨论与经验分享，适合作为入门或延伸阅读的线索。",
+    "score": 5,
+    "tags": [
+      "handwritten-digit-recognition",
+      "machine-learning",
+      "community-discussion"
+    ],
+    "audience": "beginner",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-26T14:36:17.443244+00:00"
+}
