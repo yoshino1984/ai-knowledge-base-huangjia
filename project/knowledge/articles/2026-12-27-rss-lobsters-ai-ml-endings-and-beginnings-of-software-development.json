@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-27-rss-lobsters-ai-ml-endings-and-beginnings-of-software-development",
+  "title": "Endings and Beginnings of Software Development",
+  "source": "rss:Lobsters AI ML",
+  "source_url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+  "author": "Lobsters AI ML",
+  "published_at": "2026-12-27T14:58:26.684458+00:00",
+  "collected_at": "2026-12-27T14:58:26.684460+00:00",
+  "summary": "该文章来自 Lobsters 社区，标题为“软件开发的结束与开始”，讨论软件开发周期中的收尾与启动阶段，可能涉及项目维护、重构或团队交接等话题。内容价值在于帮助开发者反思软件生命周期的完整过程，但描述信息有限，具体观点需阅读原文。",
+  "score": 6,
+  "tags": [
+    "软件工程",
+    "开发实践",
+    "项目管理"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "该文章来自 Lobsters 社区，标题为“软件开发的结束与开始”，讨论软件开发周期中的收尾与启动阶段，可能涉及项目维护、重构或团队交接等话题。内容价值在于帮助开发者反思软件生命周期的完整过程，但描述信息有限，具体观点需阅读原文。",
+    "score": 6,
+    "tags": [
+      "软件工程",
+      "开发实践",
+      "项目管理"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-27T14:59:01.595545+00:00"
+}
