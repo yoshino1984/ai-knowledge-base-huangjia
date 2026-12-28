@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-28-rss-hacker-news-best-nvidia-s-ai-chips-use-6-9-of-world-euv-capacity",
+  "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+  "source": "rss:Hacker News Best",
+  "source_url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+  "author": "Hacker News Best",
+  "published_at": "2026-12-28T18:21:52.570977+00:00",
+  "collected_at": "2026-12-28T18:21:52.570979+00:00",
+  "summary": "该文章指出，英伟达的AI芯片目前占全球EUV光刻机产能的6-9%，相比2023年的1%大幅提升，反映了AI芯片制造对先进光刻技术的需求激增。这一数据揭示了AI硬件扩张对半导体供应链的深刻影响，以及EUV产能分配的结构性变化。",
+  "score": 8,
+  "tags": [
+    "AI芯片",
+    "EUV光刻",
+    "半导体供应链",
+    "英伟达"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "该文章指出，英伟达的AI芯片目前占全球EUV光刻机产能的6-9%，相比2023年的1%大幅提升，反映了AI芯片制造对先进光刻技术的需求激增。这一数据揭示了AI硬件扩张对半导体供应链的深刻影响，以及EUV产能分配的结构性变化。",
+    "score": 8,
+    "tags": [
+      "AI芯片",
+      "EUV光刻",
+      "半导体供应链",
+      "英伟达"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-28T18:22:32.251819+00:00"
+}
