@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-29-rss-lobsters-ai-ml-effective-ml-revisited-2011",
+  "title": "Effective ML Revisited (2011)",
+  "source": "rss:Lobsters AI ML",
+  "source_url": "https://blog.janestreet.com/effective-ml-revisited/",
+  "author": "Lobsters AI ML",
+  "published_at": "2026-12-29T16:06:28.027280+00:00",
+  "collected_at": "2026-12-29T16:06:28.027287+00:00",
+  "summary": "这是一篇来自 Lobsters 的讨论帖，指向 2011 年经典文章《Effective ML Revisited》的评论区，内容围绕如何高效编写机器学习代码的工程实践与原则展开。其价值在于汇集社区对早期 ML 工程化经验的回顾与讨论，适合作为理解 ML 代码质量与可维护性演变的参考。",
+  "score": 6,
+  "tags": [
+    "machine-learning",
+    "software-engineering",
+    "best-practices",
+    "discussion"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "这是一篇来自 Lobsters 的讨论帖，指向 2011 年经典文章《Effective ML Revisited》的评论区，内容围绕如何高效编写机器学习代码的工程实践与原则展开。其价值在于汇集社区对早期 ML 工程化经验的回顾与讨论，适合作为理解 ML 代码质量与可维护性演变的参考。",
+    "score": 6,
+    "tags": [
+      "machine-learning",
+      "software-engineering",
+      "best-practices",
+      "discussion"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-29T16:07:03.103924+00:00"
+}
