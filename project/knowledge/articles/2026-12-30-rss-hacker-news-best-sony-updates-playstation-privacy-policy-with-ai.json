@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-30-rss-hacker-news-best-sony-updates-playstation-privacy-policy-with-ai",
+  "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+  "source": "rss:Hacker News Best",
+  "source_url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+  "author": "Hacker News Best",
+  "published_at": "2026-12-30T15:41:15.825839+00:00",
+  "collected_at": "2026-12-30T15:41:15.825848+00:00",
+  "summary": "索尼更新了 PlayStation 隐私政策，允许其使用用户的个人数据训练 AI 模型，且用户无法选择退出。该政策引发了关于用户隐私权和数据使用透明度的广泛讨论，在 Hacker News 上获得高关注度。",
+  "score": 8,
+  "tags": [
+    "隐私政策",
+    "AI训练",
+    "数据使用",
+    "索尼",
+    "用户权利"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "索尼更新了 PlayStation 隐私政策，允许其使用用户的个人数据训练 AI 模型，且用户无法选择退出。该政策引发了关于用户隐私权和数据使用透明度的广泛讨论，在 Hacker News 上获得高关注度。",
+    "score": 8,
+    "tags": [
+      "隐私政策",
+      "AI训练",
+      "数据使用",
+      "索尼",
+      "用户权利"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-30T15:41:54.543481+00:00"
+}

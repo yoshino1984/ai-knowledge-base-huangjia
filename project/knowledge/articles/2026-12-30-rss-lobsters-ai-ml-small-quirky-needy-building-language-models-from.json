@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-30-rss-lobsters-ai-ml-small-quirky-needy-building-language-models-from",
+  "title": "Small, quirky, needy: building language models from scratch (CCC talk)",
+  "source": "rss:Lobsters AI ML",
+  "source_url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+  "author": "Lobsters AI ML",
+  "published_at": "2026-12-30T15:41:16.220074+00:00",
+  "collected_at": "2026-12-30T15:41:16.220077+00:00",
+  "summary": "这是一篇关于从零开始构建小型语言模型的 CCC 演讲分享，强调小模型可能具有古怪、需求多的特性。内容适合对 LLM 底层原理和动手实现感兴趣的开发者，提供了从零训练语言模型的实践视角。",
+  "score": 6,
+  "tags": [
+    "language-models",
+    "from-scratch",
+    "LLM",
+    "talk"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "这是一篇关于从零开始构建小型语言模型的 CCC 演讲分享，强调小模型可能具有古怪、需求多的特性。内容适合对 LLM 底层原理和动手实现感兴趣的开发者，提供了从零训练语言模型的实践视角。",
+    "score": 6,
+    "tags": [
+      "language-models",
+      "from-scratch",
+      "LLM",
+      "talk"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-30T15:41:54.543524+00:00"
+}

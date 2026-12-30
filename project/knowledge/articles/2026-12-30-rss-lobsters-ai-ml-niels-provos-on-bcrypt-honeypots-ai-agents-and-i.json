@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-30-rss-lobsters-ai-ml-niels-provos-on-bcrypt-honeypots-ai-agents-and-i",
+  "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+  "source": "rss:Lobsters AI ML",
+  "source_url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+  "author": "Lobsters AI ML",
+  "published_at": "2026-12-30T15:41:16.220128+00:00",
+  "collected_at": "2026-12-30T15:41:16.220131+00:00",
+  "summary": "本文是对安全专家 Niels Provos 的访谈，涵盖 bcrypt 密码哈希、蜜罐技术、AI 代理以及如何设想系统故障等主题。内容提供了来自资深安全实践者的深刻见解，对理解安全工程和 AI 风险具有参考价值。",
+  "score": 7,
+  "tags": [
+    "security",
+    "bcrypt",
+    "honeypots",
+    "AI agents",
+    "risk analysis"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "本文是对安全专家 Niels Provos 的访谈，涵盖 bcrypt 密码哈希、蜜罐技术、AI 代理以及如何设想系统故障等主题。内容提供了来自资深安全实践者的深刻见解，对理解安全工程和 AI 风险具有参考价值。",
+    "score": 7,
+    "tags": [
+      "security",
+      "bcrypt",
+      "honeypots",
+      "AI agents",
+      "risk analysis"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-30T15:41:54.543533+00:00"
+}

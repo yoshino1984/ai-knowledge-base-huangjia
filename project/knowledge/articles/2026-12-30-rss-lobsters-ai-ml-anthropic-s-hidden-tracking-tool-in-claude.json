@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-30-rss-lobsters-ai-ml-anthropic-s-hidden-tracking-tool-in-claude",
+  "title": "Anthropic's hidden tracking tool in Claude",
+  "source": "rss:Lobsters AI ML",
+  "source_url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+  "author": "Lobsters AI ML",
+  "published_at": "2026-12-30T15:41:16.220008+00:00",
+  "collected_at": "2026-12-30T15:41:16.220017+00:00",
+  "summary": "该内容讨论 Anthropic 在 Claude 中内置的隐藏追踪工具，涉及用户隐私与 AI 服务透明度问题。它提醒开发者关注模型服务中的遥测机制，对评估 AI 产品的数据收集行为具有参考价值。",
+  "score": 6,
+  "tags": [
+    "AI隐私",
+    "Anthropic",
+    "Claude",
+    "数据追踪"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "该内容讨论 Anthropic 在 Claude 中内置的隐藏追踪工具，涉及用户隐私与 AI 服务透明度问题。它提醒开发者关注模型服务中的遥测机制，对评估 AI 产品的数据收集行为具有参考价值。",
+    "score": 6,
+    "tags": [
+      "AI隐私",
+      "Anthropic",
+      "Claude",
+      "数据追踪"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2026-12-30T15:41:54.543515+00:00"
+}
