@@ -1,0 +1,32 @@
+{
+  "id": "2027-01-01-rss-lobsters-ai-ml-performance-prompts",
+  "title": "Performance Prompts",
+  "source": "rss:Lobsters AI ML",
+  "source_url": "https://www.brendangregg.com/blog/2026-12-29/performance-prompts.html",
+  "author": "Lobsters AI ML",
+  "published_at": "2027-01-01T16:15:00.748587+00:00",
+  "collected_at": "2027-01-01T16:15:00.748590+00:00",
+  "summary": "该条目来自 Lobsters AI ML 的 RSS 源，标题为“Performance Prompts”，但描述仅包含指向 Lobsters 讨论页的链接，未提供正文内容。因此无法判断其具体技术细节或价值，仅能确认它涉及提示词（prompt）性能相关话题的社区讨论。",
+  "score": 3,
+  "tags": [
+    "prompt-engineering",
+    "llm",
+    "performance"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "该条目来自 Lobsters AI ML 的 RSS 源，标题为“Performance Prompts”，但描述仅包含指向 Lobsters 讨论页的链接，未提供正文内容。因此无法判断其具体技术细节或价值，仅能确认它涉及提示词（prompt）性能相关话题的社区讨论。",
+    "score": 3,
+    "tags": [
+      "prompt-engineering",
+      "llm",
+      "performance"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2027-01-01T16:15:38.477850+00:00"
+}

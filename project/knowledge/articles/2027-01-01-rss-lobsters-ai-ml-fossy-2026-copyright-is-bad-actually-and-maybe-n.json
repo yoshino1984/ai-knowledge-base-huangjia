@@ -1,0 +1,36 @@
+{
+  "id": "2027-01-01-rss-lobsters-ai-ml-fossy-2026-copyright-is-bad-actually-and-maybe-n",
+  "title": "FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthew Garrett",
+  "source": "rss:Lobsters AI ML",
+  "source_url": "https://www.youtube.com/watch?v=ec9bL6xDotI",
+  "author": "Lobsters AI ML",
+  "published_at": "2027-01-01T16:15:00.748629+00:00",
+  "collected_at": "2027-01-01T16:15:00.748631+00:00",
+  "summary": "该内容是对 FOSSY 2026 演讲的评论，探讨自由软件哲学、版权与 Copyleft 在本地大语言模型（LLM）语境下的适用性，并讨论本地模型是否能为人们提供类似自由软件的自由，使计算机更易用而非仅关注源代码。其价值在于将传统自由软件理念延伸至 AI 时代，引发对版权、模型开放性和可访问性的批判性思考。",
+  "score": 7,
+  "tags": [
+    "自由软件",
+    "版权",
+    "Copyleft",
+    "本地LLM",
+    "开源哲学"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "该内容是对 FOSSY 2026 演讲的评论，探讨自由软件哲学、版权与 Copyleft 在本地大语言模型（LLM）语境下的适用性，并讨论本地模型是否能为人们提供类似自由软件的自由，使计算机更易用而非仅关注源代码。其价值在于将传统自由软件理念延伸至 AI 时代，引发对版权、模型开放性和可访问性的批判性思考。",
+    "score": 7,
+    "tags": [
+      "自由软件",
+      "版权",
+      "Copyleft",
+      "本地LLM",
+      "开源哲学"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2027-01-01T16:15:38.477860+00:00"
+}

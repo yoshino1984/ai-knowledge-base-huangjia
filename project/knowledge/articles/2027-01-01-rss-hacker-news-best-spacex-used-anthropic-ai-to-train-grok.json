@@ -1,0 +1,36 @@
+{
+  "id": "2027-01-01-rss-hacker-news-best-spacex-used-anthropic-ai-to-train-grok",
+  "title": "SpaceX used Anthropic AI to train Grok",
+  "source": "rss:Hacker News Best",
+  "source_url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+  "author": "Hacker News Best",
+  "published_at": "2027-01-01T16:15:00.585393+00:00",
+  "collected_at": "2027-01-01T16:15:00.585395+00:00",
+  "summary": "该内容讨论 SpaceX 被曝使用 Anthropic AI 训练 Grok 的报道，涉及跨公司 AI 模型训练合作与潜在争议，并附有纽约时报、路透社等来源链接及 Hacker News 高热度讨论。其价值在于揭示前沿 AI 训练中的供应链与合规问题，引发对模型来源、数据使用和行业竞争的关注。",
+  "score": 7,
+  "tags": [
+    "AI训练",
+    "SpaceX",
+    "Anthropic",
+    "Grok",
+    "行业动态"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "该内容讨论 SpaceX 被曝使用 Anthropic AI 训练 Grok 的报道，涉及跨公司 AI 模型训练合作与潜在争议，并附有纽约时报、路透社等来源链接及 Hacker News 高热度讨论。其价值在于揭示前沿 AI 训练中的供应链与合规问题，引发对模型来源、数据使用和行业竞争的关注。",
+    "score": 7,
+    "tags": [
+      "AI训练",
+      "SpaceX",
+      "Anthropic",
+      "Grok",
+      "行业动态"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2027-01-01T16:15:38.477822+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2027-01-01-rss-hacker-news-best-shrooms-md-recreational-drugs-for-your-agent",
+  "title": "Shrooms.md – recreational drugs for your agent",
+  "source": "rss:Hacker News Best",
+  "source_url": "https://github.com/xraymemory/shrooms.md",
+  "author": "Hacker News Best",
+  "published_at": "2027-01-01T16:15:00.585450+00:00",
+  "collected_at": "2027-01-01T16:15:00.585453+00:00",
+  "summary": "该项目在 GitHub 上发布了一个名为 Shrooms.md 的工具，以“娱乐性药物”为隐喻，为 AI 代理提供类似致幻剂的提示或行为调整，旨在探索代理的非常规状态或创造力。它在 Hacker News 上获得 709 分和 191 条评论，显示出社区对代理行为操纵和趣味性实验的浓厚兴趣。",
+  "score": 6,
+  "tags": [
+    "AI代理",
+    "提示工程",
+    "开源项目",
+    "行为实验"
+  ],
+  "audience": "intermediate",
+  "analysis": {
+    "summary": "该项目在 GitHub 上发布了一个名为 Shrooms.md 的工具，以“娱乐性药物”为隐喻，为 AI 代理提供类似致幻剂的提示或行为调整，旨在探索代理的非常规状态或创造力。它在 Hacker News 上获得 709 分和 191 条评论，显示出社区对代理行为操纵和趣味性实验的浓厚兴趣。",
+    "score": 6,
+    "tags": [
+      "AI代理",
+      "提示工程",
+      "开源项目",
+      "行为实验"
+    ],
+    "audience": "intermediate",
+    "technical_category": "general",
+    "innovation": "基于项目描述和来源信息进行初步判断，适合进入后续人工复核。",
+    "difficulty": "medium"
+  },
+  "status": "draft",
+  "updated_at": "2027-01-01T16:15:38.477835+00:00"
+}
